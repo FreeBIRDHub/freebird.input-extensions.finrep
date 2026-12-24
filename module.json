@@ -1,0 +1,87 @@
+{
+  "module_id": "freebird.input-extensions.finrep",
+  "module_type": "input_layer",
+  "dependency_types": {
+    "references": [
+      "freebird.input-layer.eil",
+      "freebird.reference-definition-extensions.shared",
+      "freebird.reference-definitions.shared"
+    ],
+    "derived_from": []
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Input items the FINREP workflow's release import added: FINREP routines set them, no input-layer cube of the release has them."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_structure_item",
+      "row_selector": "rows the FINREP workflow's release import added",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "sha256": "712d67b734ee016263e8815b9337ae54b40d0d0ca257a930a9b69e6ac8f326bd"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_group.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_group.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_group",
+      "row_selector": "rows freebird.input-layer.eil lacks",
+      "sha256": "f090dd25fb57f3fde264dbf93a15a13527d27b6f31d56bab7a435ef8daf5fa1b"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_group_item.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_group_item.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_group_item",
+      "row_selector": "rows freebird.input-layer.eil lacks",
+      "sha256": "7d171fca8fde75054eb6ac34713a1c1eb3d0a8575b0b297710c160a4fb9e94cf"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_hierarchy.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_hierarchy.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_hierarchy",
+      "row_selector": "rows freebird.input-layer.eil lacks",
+      "sha256": "e1113f14e9cedadcd352591602622be7b3d278f3c438d64c30e60c8e6856d0ad"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_hierarchy_node.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_hierarchy_node.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_hierarchy_node",
+      "row_selector": "rows freebird.input-layer.eil lacks",
+      "sha256": "81bd9f69b6ffe47e69c3a9c8ec96f4aa830228ba8389b889973a3e38cd851cb8"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_relationship.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_relationship.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_relationship",
+      "row_selector": "rows freebird.input-layer.eil lacks",
+      "sha256": "0cfb429ee29d23f1ce1086b1e96e527d6a884db3a6d006799ee47621275596ea"
+    }
+  ],
+  "artefact_paths": "module",
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.input-layer.eil": "v1.3.0",
+    "freebird.reference-definition-extensions.shared": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.input-extensions.finrep",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.input-extensions.finrep, modules/freebird.input-layer.eil"
+  }
+}
